@@ -1,0 +1,8 @@
+estoque= []
+
+while True:
+    p= input ("Produto")
+    if p== "": break
+    estoque.append(p)
+for i in range (len(estoque)):
+    print (i+1, estoque [i])

@@ -1,12 +1,18 @@
+ 
+# Praticando LISTAS
+
+
 print ("\n===== LISTA DE FRUTAS =====")
 print ("Seja bem vindo!")
 
+# Lista
 
 frutas = ["maça", "banana", "laranja", "uva", "manga"]
 nome = ["ANA", "jOÃO", "BIA", "LUIZA", "PEDRO"]
 valores = [1,0, 3.5, 3.0, 12.9, 1.9]
 nomes = []
 
+# Variaveis de acrescentaç~co e remoção de elementos
 
 nomes.insert(0, "ANA")
 nomes.insert(1, "JOÃO")
@@ -35,7 +41,7 @@ if frutas == "maça" and frutas == "MAÇA" or frutas == "banana" or frutas == "l
 valores = {"maça": 1.0, "banana": 2.0, "laranja": 3.5}
 
 
-fruta = input("Digite a fruta: ").strip().lower()
+fruta = input("Digite o nome da fruta novamente: ").strip().lower()
 valor = valores.get(fruta)
 
 
@@ -55,21 +61,42 @@ if continuação == "S" or continuação == "s":
     print ("Voce deseja continuar.")
 else:
     print ("Voce não deseja continuar.")
-   
+
+
+# OPÇÕES DE PAGAMENTO
    
 print ("=== OPÇÕES DE PAGAMENTO ===")
-print ("1- PiX")
-print ("2- Cartão de credito")
-print ("3 - Cartão de débito")
+print ("1-  pix")
+print ("2-  cartão de credito")
+print ("3-  cartão de débito")
    
 pagamento = float (input("Digite a forma de pagamento: "))
 
 
 if pagamento == 1:
     print ("Voce escolheu a forma de pagamento PIX")
-    print
+    print 
 print("O seu pedido da fruta está a caminho...")
 
+if pagamento == 2:
+    print ("Voce escolheu a forma de pagamento CARTÃO DE CRÉDITO")
+    
+    
+cartão = input ("Digite o número do cartão: ")
+print ("O número do cartão é:", cartão)
 
+continuação_2 = input ("Deseja continuar? S/N")
+print ("Pagamento realizado")
+print ("O seu pedido da fruta está a caminho...")
 
+if pagamento == 3:
+    print ("Voce escolheu CARTÃO DE DÉBITO")
+    
+cartão_2 = input ("Digite o número do cartão: ")
+print ("O número do cartão ´é:", cartão_2)
 
+continuação_3 = input ("Deseja continuar? S/N")
+
+if continuação_3 == pagamento == 3:
+    print ("Pagamento realizado")
+    print ("O seu pedidp da fruta está a caminho...")
